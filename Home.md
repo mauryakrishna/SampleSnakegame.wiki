@@ -9,6 +9,7 @@ It implements following:
 * Login/logout.
 * Registering user/reset password.
 * Forgot password mail sending.
+* User email id verification mail sending.
 * Storing top 9 score of the play for that specific user.
 * Top 9 score from all other players.
 * Responsive to some of the mobile devices.
