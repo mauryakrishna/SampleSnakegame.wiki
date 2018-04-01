@@ -13,4 +13,4 @@ It implements following:
 * Top 9 score from all other players.
 * Responsive to some of the mobile devices.
 * Scaling down of board to fit into screen of small devices.
-* **Did not have support for screen swipe**
+* Have support for screen swipes
